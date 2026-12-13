@@ -1,0 +1,83 @@
+/* OI Wiki inspired academic visual refinements */
+
+:root {
+  --md-text-font: "Noto Sans SC", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --md-code-font: "JetBrains Mono", "Fira Code", Consolas, "Courier New", monospace;
+}
+
+/* Prevent wide LaTeX display formulas from overflowing the container */
+mjx-container[display="true"] {
+  display: block;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.35em 0;
+  margin: 0.8em 0;
+}
+
+/* Subtle scholarly heading spacing */
+.md-typeset h1 {
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.md-typeset h2 {
+  border-bottom: 1px solid var(--md-default-fg-color--lightest);
+  padding-bottom: 0.25em;
+  margin-top: 1.8em;
+}
+
+/* Improved table readability */
+.md-typeset table:not([class]) {
+  font-size: 0.82rem;
+  border-radius: 0.25rem;
+}
+
+.md-typeset table:not([class]) th {
+  background-color: var(--md-default-fg-color--lightest);
+  font-weight: 600;
+}
+
+/* Hero banner on homepage */
+.mlwiki-hero {
+  padding: 1.5rem 1.75rem;
+  border-radius: 0.5rem;
+  background: linear-gradient(135deg, rgba(63, 81, 181, 0.12), rgba(33, 150, 243, 0.08));
+  border-left: 4px solid var(--md-primary-fg-color);
+  margin-bottom: 1.5rem;
+}
+
+.mlwiki-hero h2 {
+  border-bottom: none;
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+  padding-bottom: 0;
+}
+
+.mlwiki-badge-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.8rem;
+}
+
+.mlwiki-badge {
+  display: inline-block;
+  padding: 0.15rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  background: var(--md-primary-fg-color--transparent);
+  color: var(--md-primary-fg-color);
+  border: 1px solid var(--md-primary-fg-color--light);
+}
+
+/* Card hover refinement */
+.md-typeset .grid.cards > ul > li,
+.md-typeset .grid.cards > ol > li {
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.md-typeset .grid.cards > ul > li:hover,
+.md-typeset .grid.cards > ol > li:hover {
+  transform: translateY(-2px);
+}

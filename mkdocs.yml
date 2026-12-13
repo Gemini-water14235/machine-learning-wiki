@@ -1,0 +1,139 @@
+site_name: ML Wiki
+site_description: 机器学习与深度学习知识百科 — 涵盖数学基础、经典算法、深度学习与工程实践的开源中文 Wiki
+site_author: Frank8020151
+site_url: https://frank8020151.github.io/machine-learning-wiki/
+repo_name: Frank8020151/machine-learning-wiki
+repo_url: https://github.com/Frank8020151/machine-learning-wiki
+edit_uri: edit/main/docs/
+
+copyright: Copyright &copy; 2026 ML Wiki Contributors · 采用 CC BY-SA 4.0 协议共享
+
+theme:
+  name: material
+  language: zh
+  icon:
+    logo: material/brain
+    repo: fontawesome/brands/github
+  font:
+    text: Noto Sans SC
+    code: JetBrains Mono
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: blue
+      toggle:
+        icon: material/brightness-7
+        name: 切换至深色模式
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: light blue
+      toggle:
+        icon: material/brightness-4
+        name: 切换至浅色模式
+  features:
+    - navigation.instant
+    - navigation.instant.progress
+    - navigation.tracking
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.indexes
+    - navigation.path
+    - navigation.top
+    - navigation.footer
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - search.share
+    - content.code.copy
+    - content.code.annotate
+    - content.tabs.link
+    - content.action.edit
+    - content.action.view
+
+plugins:
+  - search:
+      lang:
+        - zh
+        - en
+      separator: '[\s\u200b\-_,:!=\[\]()"`/]+|\.(?!\d)|&[lg]t;|(?!\b)(?=[A-Z][a-z])'
+
+markdown_extensions:
+  - abbr
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+      toc_depth: 3
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.betterem:
+      smart_enable: all
+  - pymdownx.caret
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.keys
+  - pymdownx.mark
+  - pymdownx.smartsymbols
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.tilde
+
+extra_css:
+  - stylesheets/extra.css
+
+extra_javascript:
+  - javascripts/mathjax.js
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/Frank8020151/machine-learning-wiki
+      name: GitHub Repository
+
+nav:
+  - 首页:
+      - index.md
+      - 学习路线: intro/roadmap.md
+      - 数学符号约定: intro/notation.md
+  - 数学基础:
+      - math/index.md
+      - 线性代数与矩阵微积分: math/linear-algebra.md
+      - 概率论与统计推断: math/probability.md
+      - 信息论基础: math/information-theory.md
+      - 最优化方法: math/optimization.md
+  - 经典机器学习:
+      - ml/index.md
+      - 线性回归与正则化: ml/linear-regression.md
+      - 逻辑回归与 Softmax: ml/logistic-regression.md
+      - 决策树与集成学习: ml/tree-ensemble.md
+      - 支持向量机（SVM）: ml/svm.md
+      - 聚类与降维: ml/unsupervised.md
+  - 深度学习:
+      - dl/index.md
+      - 神经网络与反向传播: dl/backprop.md
+      - 优化器与正则化: dl/optimizers-regularization.md
+      - 卷积神经网络（CNN）: dl/cnn.md
+      - 注意力机制与 Transformer: dl/transformer.md
+  - 评估与工程实践:
+      - practice/index.md
+      - 偏差-方差权衡与泛化: practice/bias-variance.md
+      - 评估指标与交叉验证: practice/metrics-cv.md
+      - 特征工程指南: practice/feature-engineering.md
