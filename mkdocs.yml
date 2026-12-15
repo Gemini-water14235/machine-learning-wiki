@@ -1,9 +1,9 @@
 site_name: ML Wiki
 site_description: 机器学习与深度学习知识百科 — 涵盖数学基础、经典算法、深度学习与工程实践的开源中文 Wiki
-site_author: Frank8020151
-site_url: https://frank8020151.github.io/machine-learning-wiki/
-repo_name: Frank8020151/machine-learning-wiki
-repo_url: https://github.com/Frank8020151/machine-learning-wiki
+site_author: Gemini-water14235
+site_url: https://gemini-water14235.github.io/machine-learning-wiki/
+repo_name: Gemini-water14235/machine-learning-wiki
+repo_url: https://github.com/Gemini-water14235/machine-learning-wiki
 edit_uri: edit/main/docs/
 
 copyright: Copyright &copy; 2026 ML Wiki Contributors · 采用 CC BY-SA 4.0 协议共享
@@ -105,7 +105,7 @@ extra_javascript:
 extra:
   social:
     - icon: fontawesome/brands/github
-      link: https://github.com/Frank8020151/machine-learning-wiki
+      link: https://github.com/Gemini-water14235/machine-learning-wiki
       name: GitHub Repository
 
 nav:
