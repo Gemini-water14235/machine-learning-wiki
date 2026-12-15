@@ -170,3 +170,6 @@ $$
     3. **LightGBM Leaf-wise 过拟合**：按叶生长在中小数据集上容易长出极深偏斜子树，务必配合 `max_depth`、`num_leaves`（建议 $< 2^{\text{max\_depth}}$）与 `min_child_samples` 联合限制。
 
 - **扩展阅读**：Tianqi Chen & Carlos Guestrin, *XGBoost: A Scalable Tree Boosting System* (KDD 2016)；Guolin Ke et al., *LightGBM: A Highly Efficient Gradient Boosting Decision Tree* (NeurIPS 2017)。
+
+!!! tip "进阶架构子词条"
+    想深入直方图做差加速、XGBoost 二阶曲率加权分位数草图、LightGBM GOSS/EFB 数学推导、CatBoost 有序目标编码（Ordered TS）与对称树位运算推理？请继续阅读：[GBDT 工业架构深度拆解（XGBoost / LightGBM / CatBoost）](gbdt-architectures.md)。

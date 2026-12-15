@@ -119,3 +119,7 @@ if __name__ == "__main__":
     3. **感受野盲区**：理论感受野虽然覆盖全图，但有效感受野（Effective Receptive Field）呈高斯分布集中在中心小区域，需要全局长程建模时常引入自注意力或大核卷积。
 
 - **扩展阅读**：Kaiming He et al., *Deep Residual Learning for Image Recognition* (CVPR 2016)；Zhuang Liu et al., *A ConvNet for the 2020s (ConvNeXt)* (CVPR 2022)。
+
+!!! tip "进阶架构子词条"
+    - 深入 Pre-Activation ResNetv2、ConvNeXt 大核倒残差与 LayerScale、ViT 与 Swin Transformer 移位窗口 FLOPs 推导与算子实现：[现代视觉骨干架构演进（ResNetv2 → ConvNeXt → ViT → Swin）](vision-architectures.md)
+    - 从规则 2D 网格扩展至非欧不规则图拓扑：[图神经网络架构（GCN / GAT / GraphSAGE / MPNN）](gnn-architectures.md)

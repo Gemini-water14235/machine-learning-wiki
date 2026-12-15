@@ -1,5 +1,5 @@
 site_name: ML Wiki
-site_description: 机器学习与深度学习知识百科 — 涵盖数学基础、经典算法、深度学习与工程实践的开源中文 Wiki
+site_description: 机器学习、深度学习与前沿模型架构知识百科 — 涵盖数学基础、经典算法、LLM/MoE/Mamba/ViT/GNN 与扩散流匹配架构的开源中文 Wiki
 site_author: Gemini-water14235
 site_url: https://gemini-water14235.github.io/machine-learning-wiki/
 repo_name: Gemini-water14235/machine-learning-wiki
@@ -123,15 +123,30 @@ nav:
       - ml/index.md
       - 线性回归与正则化: ml/linear-regression.md
       - 逻辑回归与 Softmax: ml/logistic-regression.md
-      - 决策树与集成学习: ml/tree-ensemble.md
+      - 树模型与梯度提升:
+          - 决策树与集成学习基础: ml/tree-ensemble.md
+          - GBDT 工业架构（XGBoost / LightGBM / CatBoost）: ml/gbdt-architectures.md
       - 支持向量机（SVM）: ml/svm.md
       - 聚类与降维: ml/unsupervised.md
   - 深度学习:
       - dl/index.md
-      - 神经网络与反向传播: dl/backprop.md
-      - 优化器与正则化: dl/optimizers-regularization.md
-      - 卷积神经网络（CNN）: dl/cnn.md
-      - 注意力机制与 Transformer: dl/transformer.md
+      - 基础与训练动力学:
+          - 神经网络与反向传播: dl/backprop.md
+          - 优化器与正则化: dl/optimizers-regularization.md
+      - 视觉与图结构架构:
+          - 卷积神经网络（CNN）基础: dl/cnn.md
+          - 现代视觉骨干（ResNet / ConvNeXt / ViT / Swin）: dl/vision-architectures.md
+          - 图神经网络架构（GCN / GAT / GraphSAGE）: dl/gnn-architectures.md
+      - 序列与大模型（LLM）架构:
+          - 注意力机制与 Transformer 基础: dl/transformer.md
+          - 现代 LLM 架构谱系（GPT → LLaMA / DeepSeek）: dl/llm-architectures.md
+          - 高效注意力与 KV Cache（GQA / MLA / FlashAttention）: dl/efficient-attention.md
+          - 稀疏混合专家架构（MoE）: dl/moe-architectures.md
+          - 状态空间模型与线性序列（SSM / Mamba）: dl/ssm-mamba.md
+  - 生成式模型:
+      - gen/index.md
+      - 变分自编码器架构（VAE / VQ-VAE）: gen/vae.md
+      - 扩散模型与流匹配架构（DDPM / DiT / Flow Matching）: gen/diffusion-dit.md
   - 评估与工程实践:
       - practice/index.md
       - 偏差-方差权衡与泛化: practice/bias-variance.md

@@ -43,17 +43,25 @@ hide:
 
     ---
 
-    线性与逻辑回归、正则化、决策树与集成学习（RF/GBDT/XGBoost）、支持向量机（SVM）、聚类与降维。
+    线性与逻辑回归、正则化、决策树与集成学习、**XGBoost / LightGBM / CatBoost 工业架构拆解**、SVM、聚类与降维。
 
-    [:octicons-arrow-right-24: 进入经典机器学习](ml/index.md)
+    [:octicons-arrow-right-24: 进入经典机器学习](ml/index.md) · [GBDT 工业架构](ml/gbdt-architectures.md)
 
--   :material-neural-network:{ .lg .middle } **深度学习**
+-   :material-neural-network:{ .lg .middle } **深度学习与前沿架构**
 
     ---
 
-    多层感知机与反向传播、现代优化器（AdamW）与归一化、CNN 经典架构以及注意力机制与 Transformer。
+    反向传播、AdamW/RMSNorm、**视觉骨干（ResNet/ConvNeXt/ViT/Swin）**、**GNN**，以及 **LLM 谱系、GQA/MLA、FlashAttention、MoE 与 Mamba**。
 
-    [:octicons-arrow-right-24: 进入深度学习](dl/index.md)
+    [:octicons-arrow-right-24: 进入深度学习](dl/index.md) · [LLM 架构](dl/llm-architectures.md) · [MLA/FlashAttn](dl/efficient-attention.md)
+
+-   :material-creation:{ .lg .middle } **生成式模型**
+
+    ---
+
+    四大生成范式与三难困境、**VAE / VQ-VAE** 变分与离散量化、**DDPM / Latent Diffusion U-Net / DiT（AdaLN-Zero）与 Flow Matching**。
+
+    [:octicons-arrow-right-24: 进入生成式模型](gen/index.md) · [VAE](gen/vae.md) · [DiT / Flow Matching](gen/diffusion-dit.md)
 
 -   :material-tools:{ .lg .middle } **评估与工程实践**
 
@@ -69,11 +77,12 @@ hide:
 
 ```mermaid
 flowchart LR
-    A["数学基础<br/>线代 / 概率 / 信息论 / 优化"] --> B["经典机器学习<br/>回归 / 树模型 / SVM / PCA"]
+    A["数学基础<br/>线代 / 概率 / 信息论 / 优化"] --> B["经典机器学习<br/>回归 / 树与 GBDT 架构 / SVM / PCA"]
     B --> C["评估与工程实践<br/>偏差方差 / 指标 / 特征工程"]
-    B --> D["深度学习基础<br/>反向传播 / 优化器 / 归一化"]
+    B --> D["深度学习基础<br/>反向传播 / 优化器 / CNN / Transformer"]
     C --> D
-    D --> E["现代深度架构<br/>CNN / Attention / Transformer"]
+    D --> E["前沿序列与视觉/图架构<br/>LLM / MLA / MoE / Mamba / Swin / GNN"]
+    D --> F["生成式模型架构<br/>VAE / VQ-VAE / DiT / Flow Matching"]
 ```
 
 ## 本站阅读说明

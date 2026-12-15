@@ -57,8 +57,9 @@ mkdocs build --strict
 │   ├── index.md                   # 百科首页
 │   ├── intro/                     # 学习路线与数学符号约定
 │   ├── math/                      # 数学基础（线代、概率、信息论、最优化）
-│   ├── ml/                        # 经典机器学习（线性/逻辑回归、树与集成、SVM、聚类降维）
-│   ├── dl/                        # 深度学习（反向传播、优化器、CNN、Transformer）
+│   ├── ml/                        # 经典机器学习（线性/逻辑回归、树与 GBDT 工业架构、SVM、聚类降维）
+│   ├── dl/                        # 深度学习（基础训练、视觉骨干/GNN、LLM 谱系/MLA/MoE/Mamba）
+│   ├── gen/                       # 生成式模型（VAE/VQ-VAE、扩散模型/DiT/Flow Matching）
 │   ├── practice/                  # 评估与工程实践（偏差方差、指标交叉验证、特征工程）
 │   ├── javascripts/mathjax.js     # MathJax v3 配置（兼容 navigation.instant）
 │   └── stylesheets/extra.css      # 自定义学术排版与卡片样式

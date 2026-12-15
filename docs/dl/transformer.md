@@ -140,3 +140,11 @@ if __name__ == "__main__":
     3. **Mask 数值用 `-1e9` 在 FP16 下溢出**：FP16 最大值仅 `65504`，写入 `-1e9` 会变为 `-inf` 甚至引发 `NaN`；务必使用 `float("-inf")` 或 `torch.finfo(scores.dtype).min`。
 
 - **扩展阅读**：Ashish Vaswani et al., *Attention Is All You Need* (NeurIPS 2017)；Jianlin Su et al., *RoFormer: Enhanced Transformer with Rotary Position Embedding* (2021)；Tri Dao et al., *FlashAttention* (NeurIPS 2022)。
+
+!!! tip "前沿序列与大模型架构子词条"
+    本页覆盖 Transformer 的基础机制；如需深入现代百亿/千亿基座架构与硬件底层算子，请继续阅读以下 4 篇专项深潜子词条：
+
+    - [现代大语言模型架构谱系（GPT → LLaMA / Qwen / DeepSeek）](llm-architectures.md) — SwiGLU 参数对齐、$16\Phi$ 显存核算、NTK/YaRN RoPE 外推与 QK-Norm
+    - [高效注意力与 KV Cache 架构（MQA / GQA / MLA / FlashAttention）](efficient-attention.md) — Roofline 访存墙、MLA 矩阵吸收与解耦 RoPE、Online Softmax 分块 IO 推导
+    - [稀疏混合专家架构（MoE）](moe-architectures.md) — 共享 + 细粒度专家、Switch 辅助损失与 Loss-Free 无辅助损失均衡
+    - [状态空间模型与线性序列架构（HiPPO / S4 / Mamba）](ssm-mamba.md) — ZOH 离散化、选择性机制与 $\mathcal{O}(\log L)$ 并行结合律扫描

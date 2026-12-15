@@ -22,13 +22,21 @@
 
     [:octicons-arrow-right-24: 阅读全文](logistic-regression.md)
 
--   **决策树与集成学习**
+-   **决策树与集成学习基础**
 
     ---
 
     CART 树分裂准则与剪枝、Bagging/随机森林，以及 GBDT 与 XGBoost 的二阶泰勒展开推导。
 
     [:octicons-arrow-right-24: 阅读全文](tree-ensemble.md)
+
+-   **GBDT 工业架构深度拆解（进阶）**
+
+    ---
+
+    深入 XGBoost 二阶加权分位数、LightGBM 直方图做差/GOSS/EFB、CatBoost 有序目标编码与对称树位运算推理。
+
+    [:octicons-arrow-right-24: 架构深潜](gbdt-architectures.md)
 
 -   **支持向量机（SVM）**
 
